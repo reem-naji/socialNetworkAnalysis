@@ -1,0 +1,13 @@
+# Python environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Large generated graph files
+data/processed/member1/*.ncol
+data/processed/member1/*.npz
+data/processed/member1/*adjacency_list.txt.gz
+data/processed/member1/*node_mapping.csv.gz
+data/processed/member1/validated_edges.tmp
