@@ -1,0 +1,10 @@
+﻿,Wiki-Talk (real),Erdos-Renyi,Barabasi-Albert
+Nodes,4000.0,4000.0,4000.0
+Edges,97944.0,97380.0,95424.0
+Avg degree,48.972,48.69,47.712
+Max degree,2455.0,75.0,539.0
+Avg clustering,0.3858,0.0122,0.0403
+Avg shortest path,2.398,2.534,2.46
+Diameter,4.0,3.0,3.0
+Modularity (Louvain),0.2014,0.1265,0.1207
+# communities,6.0,9.0,10.0

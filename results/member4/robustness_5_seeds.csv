@@ -1,0 +1,10 @@
+﻿,Erdos-Renyi,Barabasi-Albert
+Nodes,4000.0 ± 0.0,4000.0 ± 0.0
+Edges,97736.6 ± 337.1844,95424.0 ± 0.0
+Avg degree,48.8682 ± 0.1687,47.712 ± 0.0
+Max degree,76.6 ± 2.881,519.0 ± 28.3196
+Avg clustering,0.0122 ± 0.0001,0.0399 ± 0.0007
+Avg shortest path,2.5314 ± 0.0023,2.4618 ± 0.0025
+Diameter,3.0 ± 0.0,3.0 ± 0.0
+Modularity (Louvain),0.1265 ± 0.0017,0.1218 ± 0.0022
+# communities,9.4 ± 1.1402,8.6 ± 1.1402
