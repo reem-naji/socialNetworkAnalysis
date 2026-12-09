@@ -1,0 +1,66 @@
+{
+  "method": "2-core -> largest connected component -> seeded BFS",
+  "random_seed_for_seed_selection": 42,
+  "final_bfs_seed_original_id": "257499",
+  "original_graph_nodes": 2394385,
+  "original_undirected_edges": 4659565,
+  "two_core_node_count": 622999,
+  "largest_component_node_count": 622986,
+  "largest_component_edge_count": 2890715,
+  "final_subgraph_nodes": 4000,
+  "unique_original_node_ids": 4000,
+  "final_directed_edge_count": 133942,
+  "seed_selection_criterion": "LCC nodes with undirected degree 3 or 4",
+  "final_seed_degree": 4,
+  "seed_comparison": [
+    {
+      "seed_original_id": "257499",
+      "nodes": 4000,
+      "undirected_edges": 97944,
+      "density": 0.012246061515378845,
+      "average_degree": 48.972,
+      "connected_components": 1
+    },
+    {
+      "seed_original_id": "22489",
+      "nodes": 4000,
+      "undirected_edges": 85900,
+      "density": 0.010740185046261565,
+      "average_degree": 42.95,
+      "connected_components": 1
+    },
+    {
+      "seed_original_id": "1621010",
+      "nodes": 4000,
+      "undirected_edges": 47611,
+      "density": 0.005952863215803951,
+      "average_degree": 23.8055,
+      "connected_components": 1
+    },
+    {
+      "seed_original_id": "107249",
+      "nodes": 4000,
+      "undirected_edges": 50810,
+      "density": 0.006352838209552388,
+      "average_degree": 25.405,
+      "connected_components": 1
+    },
+    {
+      "seed_original_id": "1556171",
+      "nodes": 4000,
+      "undirected_edges": 57762,
+      "density": 0.00722205551387847,
+      "average_degree": 28.881,
+      "connected_components": 1
+    }
+  ],
+  "outputs": [
+    "data/processed/member3/2core_edges.ncol",
+    "data/processed/member3/2core_largest_component.ncol",
+    "data/processed/member3/subgraph_4000_node_ids.csv",
+    "data/processed/member3/subgraph_4000_directed_edges.csv",
+    "results/member3/seed_comparison.csv",
+    "data/wikitalk_subgraph_4000.csv"
+  ],
+  "two_core_edges_file": "data/processed/member3/2core_edges.ncol"
+}
