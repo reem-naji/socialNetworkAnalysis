@@ -11,3 +11,6 @@ data/processed/member1/*.npz
 data/processed/member1/*adjacency_list.txt.gz
 data/processed/member1/*node_mapping.csv.gz
 data/processed/member1/validated_edges.tmp
+
+# Local planning notes
+reports/**/*_plan.md

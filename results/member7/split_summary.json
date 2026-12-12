@@ -1,0 +1,48 @@
+{
+  "seed": 42,
+  "graph_type": "undirected_simple_lcc",
+  "split_ratios": {
+    "g_feature": 0.8,
+    "train_pos": 0.1,
+    "test_pos": 0.1
+  },
+  "load_stats": {
+    "source_file": "data\\wiki-Talk.txt.gz",
+    "raw_edge_rows": 5021410,
+    "self_loops_removed": 0,
+    "duplicate_or_reciprocal_collapsed": 361845,
+    "full_graph_nodes": 2394385,
+    "full_graph_edges": 4659565,
+    "full_graph_components": 2555,
+    "lcc_nodes": 2388953,
+    "lcc_edges": 4656682
+  },
+  "split": {
+    "spanning_tree_edges": 2388952,
+    "g_feature_edges": 3725346,
+    "g_feature_connected_components": 1,
+    "train_pos_edges": 465668,
+    "train_neg_edges": 465668,
+    "train_total_rows": 931336,
+    "test_pos_edges": 465668,
+    "test_neg_edges": 465668,
+    "test_total_rows": 931336
+  },
+  "degree_stats": {
+    "g_full_mean_degree": 3.8985128631664163,
+    "g_full_max_degree": 100029,
+    "g_feature_mean_degree": 3.118810625407867,
+    "g_feature_max_degree": 87451,
+    "g_feature_min_degree": 1
+  },
+  "leakage_checks": {
+    "g_feature_intersect_train_pos": 0,
+    "g_feature_intersect_test_pos": 0,
+    "train_pos_intersect_test_pos": 0,
+    "train_neg_intersect_test_neg": 0,
+    "g_full_intersect_train_neg": 0,
+    "g_full_intersect_test_neg": 0,
+    "all_passed": true
+  },
+  "runtime_seconds": 30.25
+}
