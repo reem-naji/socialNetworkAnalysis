@@ -1,0 +1,23 @@
+{
+    "sampling_method": "Breadth-First Search (BFS)",
+    "starting_node": "3215",
+    "starting_node_degree": 100029,
+    "sample_size": 4000,
+    "original_graph_nodes": 2394385,
+    "original_graph_directed_edges": 5021410,
+    "subgraph_directed_edges": 4810,
+    "subgraph_undirected_edges": 4777,
+    "directed_matrix_shape": [
+        4000,
+        4000
+    ],
+    "undirected_matrix_shape": [
+        4000,
+        4000
+    ],
+    "directed_density": 0.000300625,
+    "undirected_density": 0.000597125,
+    "directed_csr_memory_mb": 0.03819847106933594,
+    "undirected_csr_memory_mb": 0.06081962585449219,
+    "dense_uint8_memory_mb": 15.2587890625
+}
