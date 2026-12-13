@@ -1,0 +1,3 @@
+Algorithm,Modularity,Mean Modularity,Communities,Largest Community,Smallest Community
+Louvain,0.5811614871945942,0.5798378621355927,2771,279856,2
+Leiden,0.6052204652372098,0.6046066680609076,2750,233545,2
