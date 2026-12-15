@@ -1,0 +1,76 @@
+feature_set,feature,feature_family,gini_importance
+Graph-Only,deg_u,Degree Centrality,0.10891706607779589
+Graph-Only,deg_v,Degree Centrality,0.0009556581640542552
+Graph-Only,deg_sum,Degree Centrality,0.13871572233953902
+Graph-Only,deg_diff,Degree Centrality,0.05491008644836215
+Graph-Only,deg_min,Degree Centrality,0.018289521504154183
+Graph-Only,deg_max,Degree Centrality,0.07637910196155992
+Graph-Only,log_deg_u,Degree Centrality,0.08583553756261625
+Graph-Only,log_deg_v,Degree Centrality,0.006970886025823618
+Graph-Only,common_neighbors,Pairwise Similarity,0.0002512101875246571
+Graph-Only,jaccard,Pairwise Similarity,0.002478286553630452
+Graph-Only,adamic_adar,Pairwise Similarity,0.0009190551810412345
+Graph-Only,resource_allocation,Pairwise Similarity,0.0008289856856002934
+Graph-Only,preferential_attachment,Pairwise Similarity,0.1398408545320733
+Graph-Only,log_pa,Pairwise Similarity,0.16112544642720578
+Graph-Only,cosine_similarity,Pairwise Similarity,0.00021362023767746842
+Graph-Only,same_community,Community Structure,0.0005356038542932784
+Graph-Only,comm_size_u,Community Structure,0.0007658636931859282
+Graph-Only,comm_size_v,Community Structure,0.0012418460700846744
+Graph-Only,comm_size_min,Community Structure,0.001254008601394487
+Graph-Only,comm_size_max,Community Structure,0.0007532275303262463
+Graph-Only,pagerank_u,Global/Local Centrality,0.012020441772837103
+Graph-Only,pagerank_v,Global/Local Centrality,4.291302601120432e-05
+Graph-Only,pagerank_sum,Global/Local Centrality,0.0002828344956264576
+Graph-Only,pagerank_diff,Global/Local Centrality,0.00023814140707952602
+Graph-Only,pagerank_prod,Global/Local Centrality,0.0
+Graph-Only,clustering_u,Global/Local Centrality,0.02064883978836567
+Graph-Only,clustering_v,Global/Local Centrality,0.0002515189185130072
+Graph-Only,clustering_sum,Global/Local Centrality,0.022721611757060483
+Graph-Only,clustering_diff,Global/Local Centrality,0.01703272104170961
+Graph-Only,coreness_u,Global/Local Centrality,0.04496354077635876
+Graph-Only,coreness_v,Global/Local Centrality,0.0004854340617568313
+Graph-Only,coreness_min,Global/Local Centrality,0.006747031260841026
+Graph-Only,coreness_sum,Global/Local Centrality,0.062074724937407504
+Graph-Only,coreness_diff,Global/Local Centrality,0.011308658118489641
+After-SNA (Combined),id_u,Before-SNA (ID),0.04200385040893039
+After-SNA (Combined),id_v,Before-SNA (ID),0.004739769836781355
+After-SNA (Combined),id_diff,Before-SNA (ID),0.0022114391364467887
+After-SNA (Combined),id_sum,Before-SNA (ID),0.0021670310299818094
+After-SNA (Combined),id_ratio,Before-SNA (ID),0.0019123402689096747
+After-SNA (Combined),log_id_u,Before-SNA (ID),0.02431905281934286
+After-SNA (Combined),log_id_v,Before-SNA (ID),0.0015770574315152877
+After-SNA (Combined),deg_u,Degree Centrality,0.09113085803425194
+After-SNA (Combined),deg_v,Degree Centrality,0.015637263079590118
+After-SNA (Combined),deg_sum,Degree Centrality,0.11406777539804736
+After-SNA (Combined),deg_diff,Degree Centrality,0.08773808603561632
+After-SNA (Combined),deg_min,Degree Centrality,0.010631661469023182
+After-SNA (Combined),deg_max,Degree Centrality,0.10195777517171958
+After-SNA (Combined),log_deg_u,Degree Centrality,0.05318385163966276
+After-SNA (Combined),log_deg_v,Degree Centrality,0.0008572922888636445
+After-SNA (Combined),common_neighbors,Pairwise Similarity,0.00016240515834267576
+After-SNA (Combined),jaccard,Pairwise Similarity,0.00041428243119667676
+After-SNA (Combined),adamic_adar,Pairwise Similarity,0.0006472445025840391
+After-SNA (Combined),resource_allocation,Pairwise Similarity,0.000726346648828505
+After-SNA (Combined),preferential_attachment,Pairwise Similarity,0.1286990011519829
+After-SNA (Combined),log_pa,Pairwise Similarity,0.15096276218262236
+After-SNA (Combined),cosine_similarity,Pairwise Similarity,0.00015626128055108376
+After-SNA (Combined),same_community,Community Structure,0.0002638551965280938
+After-SNA (Combined),comm_size_u,Community Structure,0.0005858784473812414
+After-SNA (Combined),comm_size_v,Community Structure,0.0006247011781706389
+After-SNA (Combined),comm_size_min,Community Structure,0.0006952992410890453
+After-SNA (Combined),comm_size_max,Community Structure,0.0004683342454371544
+After-SNA (Combined),pagerank_u,Global/Local Centrality,0.00816180430369137
+After-SNA (Combined),pagerank_v,Global/Local Centrality,6.172287134198774e-05
+After-SNA (Combined),pagerank_sum,Global/Local Centrality,0.0002660870249527437
+After-SNA (Combined),pagerank_diff,Global/Local Centrality,0.0005880380590859004
+After-SNA (Combined),pagerank_prod,Global/Local Centrality,0.0
+After-SNA (Combined),clustering_u,Global/Local Centrality,0.012447132237655876
+After-SNA (Combined),clustering_v,Global/Local Centrality,0.0026193218993043068
+After-SNA (Combined),clustering_sum,Global/Local Centrality,0.028120234438668394
+After-SNA (Combined),clustering_diff,Global/Local Centrality,0.008290983506028133
+After-SNA (Combined),coreness_u,Global/Local Centrality,0.021009203202591746
+After-SNA (Combined),coreness_v,Global/Local Centrality,0.00036864745333339377
+After-SNA (Combined),coreness_min,Global/Local Centrality,0.002143806398328483
+After-SNA (Combined),coreness_sum,Global/Local Centrality,0.06633988990548129
+After-SNA (Combined),coreness_diff,Global/Local Centrality,0.011041652986138696

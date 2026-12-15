@@ -68,7 +68,7 @@ wiki-Talk.txt.gz
 | **6** | Community Detection | Louvain / Leiden on `G_feature`, modularity, community sizes, visualization | `src/member6/` *(planned)* | Pending |
 | **7** | Link Prediction & Data Splitting | 80/10/10 spanning-tree split, 1:1 negative sampling, 6-check leakage verification | `src/member7/member7_link_prediction_split.ipynb` | Done |
 | **8** | Feature Engineering | Before-SNA baseline & After-SNA structural/community/centrality feature tables | `src/member8/member8_feature_engineering.ipynb` | Done |
-| **9** | Machine Learning & Evaluation | Logistic Regression, Random Forest, Gradient Boosting & Before/After SNA comparison | `src/member9/` *(planned)* | Pending |
+| **9** | Machine Learning & Evaluation | Logistic Regression, Random Forest, Gradient Boosting & Before/After SNA comparison | `src/member9/member9_ml_evaluation.ipynb` | Done |
 | **10** | Results Validation & Integration | Leakage audit, seed reproducibility, FP/FN error analysis, final report integration | `src/member10/` *(planned)* | Pending |
 
 ---
@@ -84,6 +84,7 @@ Verified headline metrics from completed stages:
 | **Member 5** | Full-Graph Centrality | Full `2.39M`-node stats: mean total degree `4.19` (max `100,032`), max out-degree `100,022`, max in-degree `3,311`, mean closeness `0.2575`, mean clustering `0.0526` | [summary_statistics.csv](results/member5/summary_statistics.csv) · [Correlation Heatmap](results/member5/correlation_heatmap.png) |
 | **Member 7** | Link Prediction Split | Undirected LCC (`2,388,953` nodes, `4,656,682` edges) split **80/10/10**: `G_feature` = `3,725,346` edges (`1` connected component via `2,388,952` spanning-tree edges); Train = `931,336` pairs (`465,668` pos / `465,668` neg); Test = `931,336` pairs (`465,668` pos / `465,668` neg); **6/6 leakage checks passed** | [split_summary.json](results/member7/split_summary.json) · [Member 7 Report](reports/member7/Member7_Link_Prediction_Split_Report.md) |
 | **Member 8** | Feature Engineering (`G_feature`) | **Before-SNA (`7` non-graph features)** vs. **After-SNA (`41` total features)** on `931,336` train & `931,336` test pairs (`0` leakage, `0` NaNs): top univariate Test ROC-AUC **`0.9985`** (`log_pa`/`PA`), **`0.9983`** (`pagerank_prod`), **`0.9977`** (`deg_sum`); `same_community` **10.3×** enriched (`22.5%` pos vs. `2.2%` neg); avg CN **`4.25`** pos vs. **`0.0031`** neg | [feature_summary.json](results/member8/feature_summary.json) · [Member 8 Report](reports/member8/Member8_Feature_Engineering_Report.md) |
+| **Member 9** | Machine Learning & Evaluation | Selected **Gradient Boosting (`HistGradientBoostingClassifier`)** on **After-SNA (`41` features)**: Accuracy **`0.99046`**, F1 **`0.99048`**, ROC-AUC **`0.99921`**, PR-AUC **`0.99919`**, Log-Loss **`0.02974`** (overfit gap `+0.00037`); cuts errors by **`-74.64%`** vs. Before-SNA (`35,027 → 8,883`); strictly symmetric Graph-Only (`22` features) confirms **`0.99892`** ROC-AUC | [ml_summary.json](results/member9/ml_summary.json) · [Member 9 Report](reports/member9/Member9_ML_Evaluation_Report.md) |
 
 ---
 
@@ -97,7 +98,8 @@ socialNetworkAnalysis/
 │   └── processed/
 │       ├── member3/                             # 2-core, LCC, and 4,000-node subgraph files
 │       ├── member7/                             # G_feature_edges, train_samples, test_samples (.csv.gz)
-│       └── member8/                             # train/test Before-SNA & After-SNA feature tables (.csv.gz)
+│       ├── member8/                             # train/test Before-SNA & After-SNA feature tables (.csv.gz)
+│       └── member9/                             # Test predictions (.csv.gz) & serialized best models (.joblib)
 ├── src/
 │   ├── member1/                                 # 01_data_loader.py .. 04_memory_comparison.py
 │   ├── member2/                                 # Full_Graph_igraph.ipynb
@@ -106,18 +108,21 @@ socialNetworkAnalysis/
 │   ├── member5/                                 # member5_centrality_full.py
 │   ├── member6/                                 # community_detection_full.py, community_detection_train.py
 │   ├── member7/                                 # member7_link_prediction_split.ipynb
-│   └── member8/                                 # member8_feature_engineering.ipynb & .py
+│   ├── member8/                                 # member8_feature_engineering.ipynb & .py
+│   └── member9/                                 # member9_ml_evaluation.ipynb & .py
 ├── results/
 │   ├── member3/                                 # Subgraph JSON report & seed comparison CSV
 │   ├── member4/                                 # ER/BA comparison tables & plots
 │   ├── member5/                                 # Full-graph centrality tables, top-10s & plots
 │   ├── member6/                                 # Community comparison CSVs, node assignments & plot
 │   ├── member7/                                 # Split summary JSON & diagnostic plots
-│   └── member8/                                 # Feature summary JSON, statistics CSV & diagnostic plots
+│   ├── member8/                                 # Feature summary JSON, statistics CSV & diagnostic plots
+│   └── member9/                                 # Model comparison CSVs, feature importance, ROC/PR/CM plots
 ├── reports/
 │   ├── member4/                                 # Member4_Graph_Properties_Report.pdf
 │   ├── member7/                                 # Member7_Link_Prediction_Split_Report.md
-│   └── member8/                                 # Member8_Feature_Engineering_Report.md
+│   ├── member8/                                 # Member8_Feature_Engineering_Report.md
+│   └── member9/                                 # Member9_ML_Evaluation_Report.md
 ├── requirements.txt                             # Pinned Python dependencies
 └── README.md
 ```
@@ -171,6 +176,10 @@ Ensure `data/wiki-Talk.txt.gz` is present in `data/` (already tracked in this re
 - **Member 8 (Before-SNA & After-SNA feature engineering):** Open and run `src/member8/member8_feature_engineering.ipynb` (narrative walkthrough with inline plots) or run the CLI mirror:
   ```bash
   python src/member8/member8_feature_engineering.py
+  ```
+- **Member 9 (Machine learning & evaluation):** Open and run `src/member9/member9_ml_evaluation.ipynb` (walkthrough with tables & inline plots) or run the reproducible CLI pipeline (supports `--seed` for Member 10 sensitivity checks):
+  ```bash
+  python src/member9/member9_ml_evaluation.py --seed 42
   ```
 
 ---
