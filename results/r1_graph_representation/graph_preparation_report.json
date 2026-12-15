@@ -1,0 +1,14 @@
+{
+    "directed_graph": {
+        "nodes": 2394385,
+        "edges": 5021410,
+        "is_directed": true
+    },
+    "undirected_graph": {
+        "nodes": 2394385,
+        "edges": 4659565,
+        "is_directed": false
+    },
+    "conversion": "collapse",
+    "original_node_ids_preserved": true
+}

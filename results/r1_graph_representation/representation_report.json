@@ -1,0 +1,28 @@
+{
+    "directed_graph": {
+        "shape": [
+            2394385,
+            2394385
+        ],
+        "nonzero_entries": 5021410,
+        "density": 8.758660987133842e-07,
+        "sparse_memory_bytes": 69834464,
+        "dense_uint8_memory_bytes": 5733079528225,
+        "dense_float64_memory_bytes": 45864636225800,
+        "sparse_matrix_file": "data\\processed\\member1\\matrices\\directed_adjacency_matrix.npz",
+        "node_mapping_file": "data\\processed\\member1\\directed_node_mapping.csv.gz"
+    },
+    "undirected_graph": {
+        "shape": [
+            2394385,
+            2394385
+        ],
+        "nonzero_entries": 9319130,
+        "density": 1.6255016094090823e-06,
+        "sparse_memory_bytes": 121407104,
+        "dense_uint8_memory_bytes": 5733079528225,
+        "dense_float64_memory_bytes": 45864636225800,
+        "sparse_matrix_file": "data\\processed\\member1\\matrices\\undirected_adjacency_matrix.npz",
+        "node_mapping_file": "data\\processed\\member1\\undirected_node_mapping.csv.gz"
+    }
+}

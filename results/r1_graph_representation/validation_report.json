@@ -1,0 +1,11 @@
+{
+    "dataset": "wiki-Talk.txt.gz",
+    "valid_records": 5021410,
+    "invalid_records": 0,
+    "nodes_after_cleaning": 2394385,
+    "edges_before_cleaning": 5021410,
+    "self_loops_removed": 0,
+    "duplicate_edges_removed": 0,
+    "edges_after_cleaning": 5021410,
+    "graph_type": "directed"
+}
