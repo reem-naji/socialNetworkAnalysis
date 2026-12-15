@@ -1,0 +1,10 @@
+check,passed,evidence
+Member 8 graph has one connected component,True,1 component(s)
+Member 8 train/test rows are equal,True,"931,336 train / 931,336 test"
+No train-positive overlap with G_feature,True,0
+No test-positive overlap with G_feature,True,0
+No train/test pair overlap,True,0
+No non-finite values,True,0
+Train class balance is 50/50,True,0.5
+Test class balance is 50/50,True,0.5
+Identifier columns excluded from model features,True,"source, target, label"
