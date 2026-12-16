@@ -1,15 +1,3 @@
-"""
-Member 5 - Centrality Analysis on the FULL Wikipedia Talk network (python-igraph)
-Input : Member 1's directed edge list (read with Graph.Read_Ncol, original user IDs kept as vertex names)
-Graphs: directed graph   -> in-degree, out-degree, PageRank
-        undirected graph -> betweenness, closeness, clustering coefficient
-        (the undirected graph is derived from the directed one, so both share the SAME vertex order;
-         Member 1's undirected file is only used as a consistency check)
-Scale : exact for degree, PageRank, clustering. Betweenness and closeness are ESTIMATED by pivot sampling
-        (exact versions are infeasible on ~2.4M nodes); fixed seed.
-Output: src/member5/output_full/
-Run   : python src/member5/member5_centrality_full.py [directed_file] [undirected_file]
-"""
 import sys
 import time
 from pathlib import Path
